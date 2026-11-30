@@ -1,0 +1,32 @@
+{
+  "name": "wolf-empire",
+  "source": {
+    "type": "github",
+    "repo": "YOUR_GITHUB_USERNAME/wolf-empire",
+    "branch": "main"
+  },
+  "runtime": "node",
+  "build": {
+    "command": "npm install --omit=dev",
+    "watchPaths": ["src/**", "db/**", "package.json"]
+  },
+  "start": {
+    "command": "node src/server.js"
+  },
+  "port": 8080,
+  "healthcheck": {
+    "path": "/",
+    "timeout": 30
+  },
+  "resources": {
+    "cpu": "0.5",
+    "memory": "512MB"
+  },
+  "regions": ["de"],
+  "addons": {
+    "postgres": {
+      "version": "16",
+      "plan": "starter"
+    }
+  }
+}

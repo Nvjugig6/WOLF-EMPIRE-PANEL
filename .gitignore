@@ -1,0 +1,26 @@
+# deps
+node_modules/
+package-lock.json
+yarn.lock
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# local runtime
+*.log
+npm-debug.log*
+.DS_Store
+
+# editor
+.vscode/
+.idea/
+*.swp
+
+# build
+dist/
+build/
+
+# backup files
+wolf-empire-backup-*.json
